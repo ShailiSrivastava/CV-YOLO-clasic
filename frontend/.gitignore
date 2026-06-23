@@ -1,0 +1,7 @@
+# See https://nextjs.org/docs/getting-started#manual-setup
+node_modules/
+.next/
+out/
+.env
+.env.local
+*.log
